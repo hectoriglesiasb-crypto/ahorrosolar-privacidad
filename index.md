@@ -12,7 +12,7 @@ AhorroSolar («la app») la desarrolla Hector Iglesias Boquete («nosotros»). E
 Las facturas, los parámetros de tu instalación, los gastos y los simuladores se guardan en tu dispositivo. Las contraseñas de tu inversor y de Datadis se guardan cifradas en el almacenamiento seguro del dispositivo y solo se envían al servicio oficial correspondiente (el fabricante de tu inversor o Datadis) para obtener tus datos de producción y consumo. Nosotros no las recibimos. Cuando lees una factura con una foto, el escáner o un PDF, el texto se reconoce en el propio dispositivo (Google ML Kit) y la factura no se envía a ningún sitio.
 
 ## 2. Cuenta en la nube (opcional)
-Si creas una cuenta, usamos Google Firebase (Authentication y Firestore) para guardar tu correo electrónico y una copia de tus estaciones y facturas, y así tenerlas en todos tus dispositivos. Solo tú puedes acceder a esos datos. Puedes borrar la cuenta y todos sus datos desde la app (Cuenta › Borrar cuenta).
+Si creas una cuenta, usamos Google Firebase (Authentication y Firestore) para guardar tu correo electrónico y una copia de tus estaciones y facturas, y así tenerlas en todos tus dispositivos. Solo tú puedes acceder a esos datos. Puedes borrar la cuenta y todos sus datos desde la app: aquí tienes [los pasos para eliminar la cuenta](eliminar-cuenta.html).
 
 ## 3. Informes de fallos
 Usamos Firebase Crashlytics para recibir informes de cierres inesperados (modelo del dispositivo, versión del sistema y de la app, y un identificador de instalación). Solo sirven para corregir errores; no se usan para publicidad.
